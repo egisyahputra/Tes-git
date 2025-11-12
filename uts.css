@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h2 {
+  text-align: center;
+  letter-spacing: 5px;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+td {
+  border: 1px solid black;
+  padding: 6px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.header td {
+  background-color: skyblue; 
+  font-weight: bold;
+}
+
+.hijau {
+    background-color:#e0f2f1 ;
+}
+
+.kuning {
+  background-color: yellow;
+}
+
+.lulus {
+  background-color: #e0f2f1;
+  color: green;
+  font-weight: bold;
+}
+
+.tidak-lulus {
+  background-color: yellow;
+  color: red;
+  font-weight: bold;
+}
